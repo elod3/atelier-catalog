@@ -177,14 +177,14 @@ p{margin:0 0 1em}
 @media(min-width:62rem){.shop{grid-template-columns:minmax(0,7fr) minmax(0,4fr);
   column-gap:clamp(2rem,6vw,6rem);align-items:center}}
 .shop img{width:100%;aspect-ratio:3/2;object-fit:cover;filter:saturate(.9)}
-.stampbox{display:flex;gap:1.4rem;align-items:flex-start;margin-top:1.6rem}
-.stamp{flex:0 0 auto;width:7.4rem;height:7.4rem;color:var(--stamp);transform:rotate(-7deg)}
+.stampbox{display:flex;gap:1.8rem;align-items:center;margin-top:2.2rem;flex-wrap:wrap}
+.stamp{flex:0 0 auto;width:9.2rem;height:9.2rem;color:var(--stamp);transform:rotate(-7deg)}
 .stamp svg{width:100%;height:100%;overflow:visible}
 .stamp text{font-family:var(--data);font-size:7.4px;letter-spacing:.14em;fill:currentColor}
 .stamp .core{font-family:var(--display);font-size:15px;letter-spacing:.06em}
 
 /* ---- contact ----------------------------------------------------------- */
-.contact{padding-block:clamp(3.5rem,9vw,7rem)}
+.contact{padding-block:clamp(3.5rem,9vw,7rem);border-top:1px solid var(--rule)}
 .contact h2{max-width:16ch;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
 .cols{display:grid;gap:clamp(1.4rem,3vw,2.6rem)}
 @media(min-width:52rem){.cols{grid-template-columns:repeat(3,1fr)}}
