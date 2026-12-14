@@ -21,7 +21,7 @@ Totul e în `index.html`, scris o dată:
 
 | Ce | Unde |
 |---|---|
-| Numele atelierului (acum „Rotaru”) | `<title>`, `.mark`, ștampila, footer |
+| Numele atelierului (acum „Ciuciko”) | `<title>`, `.mark`, ștampila, footer |
 | Telefon, e-mail, adresă, program | secțiunea `#contact` |
 | Cele 6 lucrări (titlu, loc, an, fișa tehnică) | `<article class="work">` |
 | Datele din cartuș (hală, umiditate, rază de montaj) | `.cartouche` |
